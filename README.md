@@ -1,5 +1,7 @@
 # X / Twitter MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-devinchen2014-x-twitter-mcp-90b72453/badge.svg)](https://www.tensorblock.co/mcp/servers/github-devinchen2014-x-twitter-mcp-90b72453)
+
 LobeHub 用户请使用 [LobeHub setup / 接入说明](LOBEHUB.md)，包含专属官网入口、认证和来源配置。
 
 This public listing provides connection metadata and client examples for the hosted SocialDataX X / Twitter MCP service. The implementation is privately hosted; this directory contains public connection materials only.
